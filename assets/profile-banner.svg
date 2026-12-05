@@ -1,0 +1,17 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="155" viewBox="0 0 1000 155" role="img" aria-labelledby="title subtitle">
+  <title id="title">Lakshmi Anushka Bokka</title>
+  <desc id="subtitle">CSBS Student · Backend &amp; AI/ML</desc>
+  <defs>
+    <linearGradient id="purple" x2="100%" y2="70%">
+      <stop stop-color="#432086"/>
+      <stop offset=".55" stop-color="#6436be"/>
+      <stop offset="1" stop-color="#2549b1"/>
+    </linearGradient>
+  </defs>
+  <rect width="1000" height="155" rx="12" fill="url(#purple)"/>
+  <path d="M0 123C166 89 284 153 460 133S783 81 1000 115v28a12 12 0 0 1-12 12H12a12 12 0 0 1-12-12z" fill="#c4b5fd" opacity=".2"/>
+  <g fill="#fff" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif">
+    <text x="500" y="67" font-size="48" font-weight="700">Lakshmi Anushka Bokka</text>
+    <text x="500" y="105" font-size="23">CSBS Student · Backend &amp; AI/ML</text>
+  </g>
+</svg>

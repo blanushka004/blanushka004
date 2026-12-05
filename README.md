@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:6D28D9,50:8B5CF6,100:2563EB&text=Lakshmi%20Anushka%20Bokka&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=CSBS%20Student%20%E2%80%A2%20Backend%20%26%20AI%2FML&descAlignY=58&descSize=18">
-    <img src="https://capsule-render.vercel.app/api?type=waving&height=220&color=0:C4B5FD,50:A78BFA,100:60A5FA&text=Lakshmi%20Anushka%20Bokka&fontSize=42&fontColor=ffffff&fontAlignY=36&desc=CSBS%20Student%20%E2%80%A2%20Backend%20%26%20AI%2FML&descAlignY=58&descSize=18" alt="Lakshmi Anushka Bokka" width="100%">
-  </picture>
+  <img src="./assets/profile-banner.svg" alt="Lakshmi Anushka Bokka · CSBS Student · Backend &amp; AI/ML" width="100%">
 </p>
 
 <h1 align="center">Hey, I'm Anushka 👋</h1>
