@@ -43,6 +43,7 @@
 
 | Project | What it does | Stack |
 |---|---|---|
+| [Distributed Job Scheduler](https://github.com/blanushka004/distributed-job-scheduler) | Schedules background jobs, recovers after worker crashes, and prevents duplicate committed results. | Java, Spring Boot, PostgreSQL, React |
 | [Smart Crop Advisory](https://github.com/blanushka004/smart-crop-advisory-portfolio) | Multilingual crop planning with weather, soil guidance, AI chat, and cultivation budgets. [Demo](https://smart-crop-advisory-oregon.onrender.com/) | Next.js, TypeScript, Firebase |
 | [FinStack](https://github.com/blanushka004/FinStack) | Personal finance workspace with atomic balance updates, budgets, and transaction events. [Demo](https://fin-stack-phi.vercel.app/) | Java, Spring Boot, React, PostgreSQL |
 | [Clarity](https://github.com/blanushka004/Explainable-AI-Healthcare-System) | Explainable ML workbench with SHAP explanations and versioned model evaluation. [Demo](https://explainable-ai-healthcare-system.onrender.com/) | Python, FastAPI, SHAP |
