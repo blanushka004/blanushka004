@@ -47,7 +47,7 @@
 | [Smart Crop Advisory](https://github.com/blanushka004/smart-crop-advisory-portfolio) | Multilingual crop planning with weather, soil guidance, AI chat, and cultivation budgets. [Demo](https://smart-crop-advisory-oregon.onrender.com/) | Next.js, TypeScript, Firebase |
 | [FinStack](https://github.com/blanushka004/FinStack) | Personal finance workspace with atomic balance updates, budgets, and transaction events. [Demo](https://fin-stack-phi.vercel.app/) | Java, Spring Boot, React, PostgreSQL |
 | [Clarity](https://github.com/blanushka004/Explainable-AI-Healthcare-System) | Explainable ML workbench with SHAP explanations and versioned model evaluation. [Demo](https://explainable-ai-healthcare-system.onrender.com/) | Python, FastAPI, SHAP |
-| [VentureLens](https://github.com/blanushka004/VentureLens) | Startup funding analytics with a PostgreSQL data pipeline and interactive dashboards. | Python, Streamlit, PostgreSQL |
+| [VentureLens](https://github.com/blanushka004/VentureLens) · [Live demo](https://venture-lens-mu.vercel.app/) | Indian startup funding analytics with 12 interactive views, forecasts, and investor matching. | JavaScript, Vercel, Python, PostgreSQL |
 | [Password Strength Analyzer](https://github.com/blanushka004/password_strength_analyzer) | My first Python project, a CLI for comparing practice passwords. | Python, unittest |
 
 ---
